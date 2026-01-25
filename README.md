@@ -42,3 +42,5 @@ Currently the program manage errors handling and you can add and view students, 
 
 https://trello.com/b/7bgDJNFC
 
+# Video 
+https://youtu.be/aIOWHZSg0Eg 
