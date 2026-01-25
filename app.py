@@ -56,6 +56,7 @@ cursor.execute(
 ) """
 
 def user_menu():
+    #This function displays the user menu. The user can select options to perform different actions.
     print(f'\n === Welcome to Student Tracker ===')
     print(f'1. Add student')
     print(f'2. View students')
@@ -66,6 +67,7 @@ def user_menu():
     print(f'7. Exit')
 
 while True: 
+    #While the user does not exit the program, display the menu and prompt for input
     user_menu()
     choice = input(f'Select an Option (1-7): ')
     
